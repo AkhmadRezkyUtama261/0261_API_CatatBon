@@ -1,4 +1,4 @@
-# CatatBon Backend API (PWS 2026)
+# CatatBon Backend API (PAM 2026)
 
 REST API Backend untuk aplikasi mobile Android **CatatBon** (pencatatan daftar penghutang dan cicilan pribadi), dibangun dengan **Node.js**, **Express.js 5**, **Sequelize ORM**, **PostgreSQL (Supabase Cloud)**, **JWT**, **Swagger/OpenAPI**, dan ter-deploy online di **Vercel**.
 
